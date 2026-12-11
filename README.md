@@ -32,7 +32,8 @@ brand-assets/
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
 ├── LICENSE                ← all rights reserved
 ├── TRADEMARKS.md          ← the names and marks
-└── logos/                 ← the logo files; in logos/clear/, the logo and the spore-print icon with a clear ground
+└── logos/                 ← the logo files; in logos/clear/, the logo and the spore-print icon with a clear ground;
+                             in logos/dao/, the DAO's own three marks (the ring is the one at the foot of its printed pages)
 ```
 
 Planned layout as real assets arrive:
